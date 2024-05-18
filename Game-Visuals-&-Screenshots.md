@@ -6,7 +6,7 @@
 ### Hidden puzzle
 |                   Hidden puzzle                    |                         Hidden puzzle value Menu                          |
 | :--------------------------------------------------: | :--------------------------------------------------------: |
-| ![starting_game](https://gitlab.socs.uoguelph.ca/cis4250_w24/team_8/-/raw/main/html/images/screens/puzzle-updated.png) | ![select_stage](https://gitlab.socs.uoguelph.ca/cis4250_w24/team_8/-/raw/main/html/images/screens/puzzle-filled.png) |
+| ![starting_game](https://github.com/rehan-code/Game-Library-Web-App/tree/main/html/images/screens/puzzle-updated.png) | ![select_stage](https://github.com/rehan-code/Game-Library-Web-App/tree/main/html/images/screens/puzzle-filled.png) |
 
 ### Cryptogram puzzle
 |                   Cryptogram                   |                         Congralatuation Menu                          |
